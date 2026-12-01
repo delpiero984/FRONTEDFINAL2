@@ -1,0 +1,579 @@
+{
+  "version": "0.1-borrador",
+  "usuarios": [
+    { "id": 1, "rol": "comensal", "nombres": "Mateo Alonso", "apellidos": "Rojas Ibáñez", "correo": "mateo.rojas@aloe.ulima.edu.pe", "password": "Prueba123", "telefono": "987654321", "estadoCuenta": "activo", "localId": null, "creadoEn": "2026-08-25T10:15:00-05:00" },
+    { "id": 2, "rol": "comensal", "nombres": "Camila", "apellidos": "Ayala Ponce", "correo": "camila.ayala@aloe.ulima.edu.pe", "password": "Prueba123", "telefono": "976543210", "estadoCuenta": "activo", "localId": null, "creadoEn": "2026-08-26T08:40:00-05:00" },
+    { "id": 3, "rol": "comensal", "nombres": "Diego", "apellidos": "Salazar Trigoso", "correo": "diego.salazar@aloe.ulima.edu.pe", "password": "Prueba123", "telefono": "965432109", "estadoCuenta": "activo", "localId": null, "creadoEn": "2026-08-27T13:05:00-05:00" },
+    { "id": 4, "rol": "local", "nombres": null, "apellidos": null, "correo": "cafeteriacentral@ulima.edu.pe", "password": "Prueba123", "telefono": "945112330", "estadoCuenta": "activo", "localId": 1, "creadoEn": "2026-08-20T09:00:00-05:00" },
+    { "id": 5, "rol": "local", "nombres": null, "apellidos": null, "correo": "sangucheriae@ulima.edu.pe", "password": "Prueba123", "telefono": "912445780", "estadoCuenta": "activo", "localId": 2, "creadoEn": "2026-08-20T09:30:00-05:00" },
+    { "id": 6, "rol": "local", "nombres": null, "apellidos": null, "correo": "cafebiblioteca@ulima.edu.pe", "password": "Prueba123", "telefono": "934221876", "estadoCuenta": "activo", "localId": 3, "creadoEn": "2026-08-21T11:00:00-05:00" },
+    { "id": 7, "rol": "local", "nombres": null, "apellidos": null, "correo": "menun@ulima.edu.pe", "password": "Prueba123", "telefono": "956334120", "estadoCuenta": "activo", "localId": 4, "creadoEn": "2026-08-21T12:00:00-05:00" },
+    { "id": 8, "rol": "local", "nombres": null, "apellidos": null, "correo": "jugueriafuente@ulima.edu.pe", "password": "Prueba123", "telefono": "987120456", "estadoCuenta": "activo", "localId": 5, "creadoEn": "2026-08-22T09:00:00-05:00" }
+  ],
+
+  "locales": [
+    {
+      "id": 1,
+      "nombreComercial": "Cafetería Central",
+      "ruc": "20512345678",
+      "sede": "Monterrico",
+      "ubicacion": "Pabellón A, primer piso",
+      "descripcion": "Desayunos, menú del día y café pasado. Atendemos pedidos anticipados desde las 07:00 con recojo en el mostrador principal del pabellón A.",
+      "correoContacto": "cafeteriacentral@ulima.edu.pe",
+      "telefono": "945112330",
+      "logoUrl": "/img/locales/cafeteria-central-logo.jpg",
+      "fotos": ["/img/locales/cafeteria-central-1.jpg", "/img/locales/cafeteria-central-2.jpg"],
+      "estado": "abierto",
+      "horario": [
+        { "dia": "lunes", "abierto": true, "apertura": "07:00", "cierre": "19:00" },
+        { "dia": "martes", "abierto": true, "apertura": "07:00", "cierre": "19:00" },
+        { "dia": "miercoles", "abierto": true, "apertura": "07:00", "cierre": "19:00" },
+        { "dia": "jueves", "abierto": true, "apertura": "07:00", "cierre": "19:00" },
+        { "dia": "viernes", "abierto": true, "apertura": "07:00", "cierre": "19:00" },
+        { "dia": "sabado", "abierto": true, "apertura": "08:00", "cierre": "13:00" },
+        { "dia": "domingo", "abierto": false, "apertura": null, "cierre": null }
+      ],
+      "creadoEn": "2026-08-20T09:00:00-05:00"
+    },
+    {
+      "id": 2,
+      "nombreComercial": "Sanguchería del pabellón E",
+      "ruc": "20587654321",
+      "sede": "Monterrico",
+      "ubicacion": "Pabellón E, primer piso",
+      "descripcion": "Sánguches criollos preparados al momento: butifarra, lechón y pollo. Recojo en la ventanilla del pabellón E.",
+      "correoContacto": "sangucheriae@ulima.edu.pe",
+      "telefono": "912445780",
+      "logoUrl": "/img/locales/sangucheria-e-logo.jpg",
+      "fotos": ["/img/locales/sangucheria-e-1.jpg"],
+      "estado": "abierto",
+      "horario": [
+        { "dia": "lunes", "abierto": true, "apertura": "08:00", "cierre": "18:00" },
+        { "dia": "martes", "abierto": true, "apertura": "08:00", "cierre": "18:00" },
+        { "dia": "miercoles", "abierto": true, "apertura": "08:00", "cierre": "18:00" },
+        { "dia": "jueves", "abierto": true, "apertura": "08:00", "cierre": "18:00" },
+        { "dia": "viernes", "abierto": true, "apertura": "08:00", "cierre": "18:00" },
+        { "dia": "sabado", "abierto": false, "apertura": null, "cierre": null },
+        { "dia": "domingo", "abierto": false, "apertura": null, "cierre": null }
+      ],
+      "creadoEn": "2026-08-20T09:30:00-05:00"
+    },
+    {
+      "id": 3,
+      "nombreComercial": "Café de Biblioteca",
+      "ruc": "10456789012",
+      "sede": "Monterrico",
+      "ubicacion": "Biblioteca, piso 1",
+      "descripcion": "Café de especialidad, infusiones y dulces para acompañar el estudio. Recojo en la barra junto al ingreso de la biblioteca.",
+      "correoContacto": "cafebiblioteca@ulima.edu.pe",
+      "telefono": "934221876",
+      "logoUrl": "/img/locales/cafe-biblioteca-logo.jpg",
+      "fotos": [],
+      "estado": "abierto",
+      "horario": [
+        { "dia": "lunes", "abierto": true, "apertura": "08:00", "cierre": "20:00" },
+        { "dia": "martes", "abierto": true, "apertura": "08:00", "cierre": "20:00" },
+        { "dia": "miercoles", "abierto": true, "apertura": "08:00", "cierre": "20:00" },
+        { "dia": "jueves", "abierto": true, "apertura": "08:00", "cierre": "20:00" },
+        { "dia": "viernes", "abierto": true, "apertura": "08:00", "cierre": "20:00" },
+        { "dia": "sabado", "abierto": true, "apertura": "09:00", "cierre": "13:00" },
+        { "dia": "domingo", "abierto": false, "apertura": null, "cierre": null }
+      ],
+      "creadoEn": "2026-08-21T11:00:00-05:00"
+    },
+    {
+      "id": 4,
+      "nombreComercial": "Menú Universitario N",
+      "ruc": "20601234567",
+      "sede": "Monterrico",
+      "ubicacion": "Pabellón N, patio norte",
+      "descripcion": "Menú ejecutivo y vegetariano de lunes a viernes: entrada, fondo y refresco.",
+      "correoContacto": "menun@ulima.edu.pe",
+      "telefono": "956334120",
+      "logoUrl": "/img/locales/menu-n-logo.jpg",
+      "fotos": ["/img/locales/menu-n-1.jpg"],
+      "estado": "suspendido",
+      "horario": [
+        { "dia": "lunes", "abierto": true, "apertura": "11:30", "cierre": "15:00" },
+        { "dia": "martes", "abierto": true, "apertura": "11:30", "cierre": "15:00" },
+        { "dia": "miercoles", "abierto": true, "apertura": "11:30", "cierre": "15:00" },
+        { "dia": "jueves", "abierto": true, "apertura": "11:30", "cierre": "15:00" },
+        { "dia": "viernes", "abierto": true, "apertura": "11:30", "cierre": "15:00" },
+        { "dia": "sabado", "abierto": false, "apertura": null, "cierre": null },
+        { "dia": "domingo", "abierto": false, "apertura": null, "cierre": null }
+      ],
+      "creadoEn": "2026-08-21T12:00:00-05:00"
+    },
+    {
+      "id": 5,
+      "nombreComercial": "Juguería La Fuente",
+      "ruc": "10723456781",
+      "sede": "Monterrico",
+      "ubicacion": "Patio central",
+      "descripcion": "Jugos y extractos de fruta fresca preparados al momento.",
+      "correoContacto": "jugueriafuente@ulima.edu.pe",
+      "telefono": "987120456",
+      "logoUrl": "/img/locales/jugueria-fuente-logo.jpg",
+      "fotos": [],
+      "estado": "cerrado",
+      "horario": [
+        { "dia": "lunes", "abierto": true, "apertura": "09:00", "cierre": "17:00" },
+        { "dia": "martes", "abierto": true, "apertura": "09:00", "cierre": "17:00" },
+        { "dia": "miercoles", "abierto": true, "apertura": "09:00", "cierre": "17:00" },
+        { "dia": "jueves", "abierto": true, "apertura": "09:00", "cierre": "17:00" },
+        { "dia": "viernes", "abierto": true, "apertura": "09:00", "cierre": "17:00" },
+        { "dia": "sabado", "abierto": false, "apertura": null, "cierre": null },
+        { "dia": "domingo", "abierto": false, "apertura": null, "cierre": null }
+      ],
+      "creadoEn": "2026-08-22T09:00:00-05:00"
+    }
+  ],
+
+  "categorias": [
+    { "id": 1, "localId": 1, "nombre": "Desayunos", "orden": 1 },
+    { "id": 2, "localId": 1, "nombre": "Sándwiches", "orden": 2 },
+    { "id": 3, "localId": 1, "nombre": "Menú del día", "orden": 3 },
+    { "id": 4, "localId": 1, "nombre": "Bebidas", "orden": 4 },
+    { "id": 5, "localId": 1, "nombre": "Snacks", "orden": 5 },
+    { "id": 6, "localId": 1, "nombre": "Postres", "orden": 6 },
+    { "id": 7, "localId": 2, "nombre": "Sánguches", "orden": 1 },
+    { "id": 8, "localId": 2, "nombre": "Bebidas", "orden": 2 },
+    { "id": 9, "localId": 3, "nombre": "Cafés", "orden": 1 },
+    { "id": 10, "localId": 3, "nombre": "Dulces", "orden": 2 },
+    { "id": 11, "localId": 4, "nombre": "Menús", "orden": 1 },
+    { "id": 12, "localId": 5, "nombre": "Jugos", "orden": 1 },
+    { "id": 13, "localId": 5, "nombre": "Extractos", "orden": 2 }
+  ],
+
+  "productos": [
+    {
+      "id": 1, "localId": 1, "categoriaId": 1,
+      "nombre": "Pan con palta",
+      "descripcion": "Pan ciabatta, palta fuerte y tomate.",
+      "precioCent": 850, "tiempoPreparacionMin": 6, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/pan-con-palta.jpg",
+      "gruposOpciones": [
+        { "id": 1, "nombre": "Tipo de pan", "tipoSeleccion": "unica", "obligatorio": true, "alternativas": [
+          { "id": 1, "nombre": "Pan ciabatta", "precioExtraCent": 0 },
+          { "id": 2, "nombre": "Pan francés", "precioExtraCent": 0 },
+          { "id": 3, "nombre": "Pan integral", "precioExtraCent": 50 }
+        ] }
+      ]
+    },
+    {
+      "id": 2, "localId": 1, "categoriaId": 1,
+      "nombre": "Tostadas con mermelada",
+      "descripcion": "Pan de molde, mermelada de fresa y mantequilla.",
+      "precioCent": 550, "tiempoPreparacionMin": 4, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/tostadas-mermelada.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 3, "localId": 1, "categoriaId": 1,
+      "nombre": "Ensalada de frutas",
+      "descripcion": "Papaya, piña, plátano y miel.",
+      "precioCent": 700, "tiempoPreparacionMin": 5, "disponibilidad": "agotado",
+      "fotoUrl": "/img/productos/ensalada-frutas.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 4, "localId": 1, "categoriaId": 1,
+      "nombre": "Pan con chicharrón",
+      "descripcion": "Pan francés, chicharrón de cerdo, camote frito y salsa criolla.",
+      "precioCent": 1200, "tiempoPreparacionMin": 10, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/pan-chicharron.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 5, "localId": 1, "categoriaId": 2,
+      "nombre": "Sándwich de pollo deshilachado",
+      "descripcion": "Pan francés, pollo deshilachado, salsa criolla y mayonesa de la casa.",
+      "precioCent": 950, "tiempoPreparacionMin": 8, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/sandwich-pollo.jpg",
+      "gruposOpciones": [
+        { "id": 2, "nombre": "Tipo de pan", "tipoSeleccion": "unica", "obligatorio": true, "alternativas": [
+          { "id": 4, "nombre": "Pan francés", "precioExtraCent": 0 },
+          { "id": 5, "nombre": "Pan ciabatta", "precioExtraCent": 100 },
+          { "id": 6, "nombre": "Pan integral", "precioExtraCent": 150 }
+        ] },
+        { "id": 3, "nombre": "Agregados", "tipoSeleccion": "multiple", "obligatorio": false, "alternativas": [
+          { "id": 7, "nombre": "Agregar queso", "precioExtraCent": 200 },
+          { "id": 8, "nombre": "Palta extra", "precioExtraCent": 250 },
+          { "id": 9, "nombre": "Doble porción de pollo", "precioExtraCent": 400 }
+        ] },
+        { "id": 4, "nombre": "Para llevar", "tipoSeleccion": "unica", "obligatorio": false, "alternativas": [
+          { "id": 10, "nombre": "En el local", "precioExtraCent": 0 },
+          { "id": 11, "nombre": "Empaque para llevar", "precioExtraCent": 50 }
+        ] }
+      ]
+    },
+    {
+      "id": 6, "localId": 1, "categoriaId": 2,
+      "nombre": "Sándwich de jamón y queso",
+      "descripcion": "Pan de molde, jamón inglés y queso edam.",
+      "precioCent": 750, "tiempoPreparacionMin": 5, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/sandwich-jamon-queso.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 7, "localId": 1, "categoriaId": 2,
+      "nombre": "Triple clásico",
+      "descripcion": "Pan de molde, palta, tomate y huevo.",
+      "precioCent": 800, "tiempoPreparacionMin": 6, "disponibilidad": "retirado",
+      "fotoUrl": "/img/productos/triple-clasico.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 8, "localId": 1, "categoriaId": 3,
+      "nombre": "Menú ejecutivo",
+      "descripcion": "Entrada, fondo del día y refresco.",
+      "precioCent": 1400, "tiempoPreparacionMin": 15, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/menu-ejecutivo.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 9, "localId": 1, "categoriaId": 3,
+      "nombre": "Menú especial",
+      "descripcion": "Entrada, lomo saltado y refresco.",
+      "precioCent": 1800, "tiempoPreparacionMin": 15, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/menu-especial.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 10, "localId": 1, "categoriaId": 4,
+      "nombre": "Café pasado",
+      "descripcion": "Café de Chanchamayo, taza de 8 oz.",
+      "precioCent": 350, "tiempoPreparacionMin": 3, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/cafe-pasado.jpg",
+      "gruposOpciones": [
+        { "id": 5, "nombre": "Endulzante", "tipoSeleccion": "unica", "obligatorio": false, "alternativas": [
+          { "id": 12, "nombre": "Con azúcar", "precioExtraCent": 0 },
+          { "id": 13, "nombre": "Sin azúcar", "precioExtraCent": 0 }
+        ] },
+        { "id": 6, "nombre": "Para llevar", "tipoSeleccion": "unica", "obligatorio": false, "alternativas": [
+          { "id": 14, "nombre": "En el local", "precioExtraCent": 0 },
+          { "id": 15, "nombre": "Empaque para llevar", "precioExtraCent": 50 }
+        ] }
+      ]
+    },
+    {
+      "id": 11, "localId": 1, "categoriaId": 4,
+      "nombre": "Jugo surtido",
+      "descripcion": "Papaya, plátano y naranja licuados al momento. Vaso de 16 oz.",
+      "precioCent": 650, "tiempoPreparacionMin": 5, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/jugo-surtido.jpg",
+      "gruposOpciones": [
+        { "id": 7, "nombre": "Tamaño", "tipoSeleccion": "unica", "obligatorio": true, "alternativas": [
+          { "id": 16, "nombre": "Personal", "precioExtraCent": 0 },
+          { "id": 17, "nombre": "Grande", "precioExtraCent": 250 }
+        ] },
+        { "id": 8, "nombre": "Endulzante", "tipoSeleccion": "unica", "obligatorio": false, "alternativas": [
+          { "id": 18, "nombre": "Con azúcar", "precioExtraCent": 0 },
+          { "id": 19, "nombre": "Sin azúcar", "precioExtraCent": 0 }
+        ] }
+      ]
+    },
+    {
+      "id": 12, "localId": 1, "categoriaId": 4,
+      "nombre": "Chicha morada",
+      "descripcion": "Vaso de 16 oz, endulzada al momento.",
+      "precioCent": 450, "tiempoPreparacionMin": 2, "disponibilidad": "agotado",
+      "fotoUrl": "/img/productos/chicha-morada.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 13, "localId": 1, "categoriaId": 5,
+      "nombre": "Empanada de carne",
+      "descripcion": "Masa casera con carne y aceituna.",
+      "precioCent": 500, "tiempoPreparacionMin": 3, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/empanada-carne.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 14, "localId": 1, "categoriaId": 5,
+      "nombre": "Empanada de pollo",
+      "descripcion": "Masa casera con pollo y huevo.",
+      "precioCent": 500, "tiempoPreparacionMin": 3, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/empanada-pollo.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 15, "localId": 2, "categoriaId": 7,
+      "nombre": "Butifarra",
+      "descripcion": "Pan francés, jamón del país y salsa criolla.",
+      "precioCent": 900, "tiempoPreparacionMin": 7, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/butifarra.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 16, "localId": 2, "categoriaId": 7,
+      "nombre": "Sánguche de lechón",
+      "descripcion": "Pan francés, lechón, camote frito y salsa criolla.",
+      "precioCent": 1250, "tiempoPreparacionMin": 8, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/sanguche-lechon.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 17, "localId": 2, "categoriaId": 8,
+      "nombre": "Limonada",
+      "descripcion": "Vaso de 16 oz con limón recién exprimido.",
+      "precioCent": 400, "tiempoPreparacionMin": 2, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/limonada.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 18, "localId": 3, "categoriaId": 9,
+      "nombre": "Café americano",
+      "descripcion": "Espresso doble alargado con agua caliente, 8 oz.",
+      "precioCent": 400, "tiempoPreparacionMin": 3, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/cafe-americano.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 19, "localId": 3, "categoriaId": 9,
+      "nombre": "Capuccino",
+      "descripcion": "Espresso, leche vaporizada y espuma, 8 oz.",
+      "precioCent": 700, "tiempoPreparacionMin": 4, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/capuccino.jpg",
+      "gruposOpciones": [
+        { "id": 9, "nombre": "Leche", "tipoSeleccion": "unica", "obligatorio": true, "alternativas": [
+          { "id": 20, "nombre": "Entera", "precioExtraCent": 0 },
+          { "id": 21, "nombre": "Deslactosada", "precioExtraCent": 50 },
+          { "id": 22, "nombre": "De almendras", "precioExtraCent": 150 }
+        ] }
+      ]
+    },
+    {
+      "id": 20, "localId": 3, "categoriaId": 10,
+      "nombre": "Alfajor de maicena",
+      "descripcion": "Relleno de manjar blanco.",
+      "precioCent": 350, "tiempoPreparacionMin": 1, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/alfajor.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 21, "localId": 3, "categoriaId": 10,
+      "nombre": "Cheesecake de maracuyá",
+      "descripcion": "Porción individual.",
+      "precioCent": 850, "tiempoPreparacionMin": 2, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/cheesecake-maracuya.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 22, "localId": 4, "categoriaId": 11,
+      "nombre": "Menú ejecutivo",
+      "descripcion": "Entrada, fondo del día y refresco.",
+      "precioCent": 1400, "tiempoPreparacionMin": 15, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/menu-n-ejecutivo.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 23, "localId": 4, "categoriaId": 11,
+      "nombre": "Menú vegetariano",
+      "descripcion": "Entrada, fondo vegetariano y refresco.",
+      "precioCent": 1300, "tiempoPreparacionMin": 15, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/menu-n-vegetariano.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 24, "localId": 5, "categoriaId": 12,
+      "nombre": "Jugo de papaya",
+      "descripcion": "Vaso de 16 oz.",
+      "precioCent": 600, "tiempoPreparacionMin": 4, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/jugo-papaya.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 25, "localId": 5, "categoriaId": 12,
+      "nombre": "Jugo surtido",
+      "descripcion": "Papaya, plátano y naranja. Vaso de 16 oz.",
+      "precioCent": 750, "tiempoPreparacionMin": 5, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/jugo-surtido-fuente.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 26, "localId": 5, "categoriaId": 13,
+      "nombre": "Extracto verde",
+      "descripcion": "Piña, apio, pepino y kion.",
+      "precioCent": 900, "tiempoPreparacionMin": 5, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/extracto-verde.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 27, "localId": 1, "categoriaId": 1,
+      "nombre": "Avena con frutas",
+      "descripcion": "Avena cocida en leche con plátano, fresa y canela.",
+      "precioCent": 600, "tiempoPreparacionMin": 5, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/avena-frutas.jpg",
+      "gruposOpciones": []
+    },
+    {
+      "id": 28, "localId": 1, "categoriaId": 1,
+      "nombre": "Huevos revueltos con pan",
+      "descripcion": "Dos huevos revueltos, pan francés y mantequilla.",
+      "precioCent": 900, "tiempoPreparacionMin": 7, "disponibilidad": "disponible",
+      "fotoUrl": "/img/productos/huevos-revueltos.jpg",
+      "gruposOpciones": []
+    }
+  ],
+
+  "pedidos": [
+    {
+      "id": 1, "codigo": "PED-4700", "comensalId": 1, "localId": 5,
+      "fechaRecojo": "2026-09-04", "franja": "10:30",
+      "items": [
+        { "productoId": 24, "nombre": "Jugo de papaya", "precioUnitCent": 600, "cantidad": 1, "opciones": [], "nota": null, "subtotalCent": 600 },
+        { "productoId": 26, "nombre": "Extracto verde", "precioUnitCent": 900, "cantidad": 1, "opciones": [], "nota": null, "subtotalCent": 900 }
+      ],
+      "totalCent": 1500,
+      "estado": "entregado",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-04T10:05:00-05:00" },
+        { "estado": "en_preparacion", "en": "2026-09-04T10:12:00-05:00" },
+        { "estado": "listo", "en": "2026-09-04T10:24:00-05:00" },
+        { "estado": "entregado", "en": "2026-09-04T10:33:00-05:00" }
+      ],
+      "motivoRechazo": null,
+      "creadoEn": "2026-09-04T10:05:00-05:00"
+    },
+    {
+      "id": 2, "codigo": "PED-4790", "comensalId": 1, "localId": 2,
+      "fechaRecojo": "2026-09-11", "franja": "12:00",
+      "items": [
+        { "productoId": 15, "nombre": "Butifarra", "precioUnitCent": 900, "cantidad": 1, "opciones": [], "nota": null, "subtotalCent": 900 }
+      ],
+      "totalCent": 900,
+      "estado": "cancelado",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-11T11:20:00-05:00" },
+        { "estado": "cancelado", "en": "2026-09-11T11:31:00-05:00" }
+      ],
+      "motivoRechazo": null,
+      "creadoEn": "2026-09-11T11:20:00-05:00"
+    },
+    {
+      "id": 3, "codigo": "PED-4760", "comensalId": 3, "localId": 1,
+      "fechaRecojo": "2026-09-14", "franja": "10:30",
+      "items": [
+        { "productoId": 1, "nombre": "Pan con palta", "precioUnitCent": 850, "cantidad": 1,
+          "opciones": [ { "grupoId": 1, "grupo": "Tipo de pan", "alternativaId": 1, "alternativa": "Pan ciabatta", "precioExtraCent": 0 } ],
+          "nota": null, "subtotalCent": 850 }
+      ],
+      "totalCent": 850,
+      "estado": "no_recogido",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-14T09:50:00-05:00" },
+        { "estado": "en_preparacion", "en": "2026-09-14T10:05:00-05:00" },
+        { "estado": "listo", "en": "2026-09-14T10:20:00-05:00" },
+        { "estado": "no_recogido", "en": "2026-09-14T10:46:00-05:00" }
+      ],
+      "motivoRechazo": null,
+      "creadoEn": "2026-09-14T09:50:00-05:00"
+    },
+    {
+      "id": 4, "codigo": "PED-4805", "comensalId": 2, "localId": 1,
+      "fechaRecojo": "2026-09-15", "franja": "10:30",
+      "items": [
+        { "productoId": 13, "nombre": "Empanada de carne", "precioUnitCent": 500, "cantidad": 1, "opciones": [], "nota": null, "subtotalCent": 500 },
+        { "productoId": 10, "nombre": "Café pasado", "precioUnitCent": 350, "cantidad": 1,
+          "opciones": [
+            { "grupoId": 5, "grupo": "Endulzante", "alternativaId": 13, "alternativa": "Sin azúcar", "precioExtraCent": 0 },
+            { "grupoId": 6, "grupo": "Para llevar", "alternativaId": 14, "alternativa": "En el local", "precioExtraCent": 0 }
+          ],
+          "nota": null, "subtotalCent": 350 }
+      ],
+      "totalCent": 850,
+      "estado": "entregado",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-15T09:58:00-05:00" },
+        { "estado": "en_preparacion", "en": "2026-09-15T10:10:00-05:00" },
+        { "estado": "listo", "en": "2026-09-15T10:25:00-05:00" },
+        { "estado": "entregado", "en": "2026-09-15T10:34:00-05:00" }
+      ],
+      "motivoRechazo": null,
+      "creadoEn": "2026-09-15T09:58:00-05:00"
+    },
+    {
+      "id": 5, "codigo": "PED-4821", "comensalId": 1, "localId": 1,
+      "fechaRecojo": "2026-09-15", "franja": "11:30",
+      "items": [
+        { "productoId": 5, "nombre": "Sándwich de pollo deshilachado", "precioUnitCent": 950, "cantidad": 2,
+          "opciones": [
+            { "grupoId": 2, "grupo": "Tipo de pan", "alternativaId": 4, "alternativa": "Pan francés", "precioExtraCent": 0 },
+            { "grupoId": 3, "grupo": "Agregados", "alternativaId": 7, "alternativa": "Agregar queso", "precioExtraCent": 200 },
+            { "grupoId": 4, "grupo": "Para llevar", "alternativaId": 10, "alternativa": "En el local", "precioExtraCent": 0 }
+          ],
+          "nota": "Sin cebolla, por favor.", "subtotalCent": 2300 },
+        { "productoId": 11, "nombre": "Jugo surtido", "precioUnitCent": 650, "cantidad": 1,
+          "opciones": [
+            { "grupoId": 7, "grupo": "Tamaño", "alternativaId": 17, "alternativa": "Grande", "precioExtraCent": 250 },
+            { "grupoId": 8, "grupo": "Endulzante", "alternativaId": 19, "alternativa": "Sin azúcar", "precioExtraCent": 0 }
+          ],
+          "nota": null, "subtotalCent": 900 },
+        { "productoId": 10, "nombre": "Café pasado", "precioUnitCent": 350, "cantidad": 1,
+          "opciones": [
+            { "grupoId": 6, "grupo": "Para llevar", "alternativaId": 15, "alternativa": "Empaque para llevar", "precioExtraCent": 50 }
+          ],
+          "nota": null, "subtotalCent": 400 }
+      ],
+      "totalCent": 3600,
+      "estado": "en_preparacion",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-15T11:02:00-05:00" },
+        { "estado": "en_preparacion", "en": "2026-09-15T11:04:00-05:00" }
+      ],
+      "motivoRechazo": null,
+      "creadoEn": "2026-09-15T11:02:00-05:00"
+    },
+    {
+      "id": 6, "codigo": "PED-4842", "comensalId": 2, "localId": 1,
+      "fechaRecojo": "2026-09-15", "franja": "12:00",
+      "items": [
+        { "productoId": 8, "nombre": "Menú ejecutivo", "precioUnitCent": 1400, "cantidad": 1, "opciones": [], "nota": null, "subtotalCent": 1400 }
+      ],
+      "totalCent": 1400,
+      "estado": "recibido",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-15T11:20:00-05:00" }
+      ],
+      "motivoRechazo": null,
+      "creadoEn": "2026-09-15T11:20:00-05:00"
+    },
+    {
+      "id": 7, "codigo": "PED-4845", "comensalId": 1, "localId": 4,
+      "fechaRecojo": "2026-09-15", "franja": "12:00",
+      "items": [
+        { "productoId": 22, "nombre": "Menú ejecutivo", "precioUnitCent": 1400, "cantidad": 1, "opciones": [], "nota": null, "subtotalCent": 1400 }
+      ],
+      "totalCent": 1400,
+      "estado": "rechazado",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-15T11:10:00-05:00" },
+        { "estado": "rechazado", "en": "2026-09-15T11:15:00-05:00" }
+      ],
+      "motivoRechazo": { "tipo": "producto_agotado", "detalle": "Se terminó el menú ejecutivo antes de tu franja de recojo." },
+      "creadoEn": "2026-09-15T11:10:00-05:00"
+    },
+    {
+      "id": 8, "codigo": "PED-4835", "comensalId": 2, "localId": 3,
+      "fechaRecojo": "2026-09-15", "franja": "16:00",
+      "items": [
+        { "productoId": 19, "nombre": "Capuccino", "precioUnitCent": 700, "cantidad": 1,
+          "opciones": [
+            { "grupoId": 9, "grupo": "Leche", "alternativaId": 21, "alternativa": "Deslactosada", "precioExtraCent": 50 }
+          ],
+          "nota": null, "subtotalCent": 750 },
+        { "productoId": 20, "nombre": "Alfajor de maicena", "precioUnitCent": 350, "cantidad": 1, "opciones": [], "nota": null, "subtotalCent": 350 }
+      ],
+      "totalCent": 1100,
+      "estado": "listo",
+      "historialEstados": [
+        { "estado": "recibido", "en": "2026-09-15T15:32:00-05:00" },
+        { "estado": "en_preparacion", "en": "2026-09-15T15:48:00-05:00" },
+        { "estado": "listo", "en": "2026-09-15T15:56:00-05:00" }
+      ],
+      "motivoRechazo": null,
+      "creadoEn": "2026-09-15T15:32:00-05:00"
+    }
+  ]
+}

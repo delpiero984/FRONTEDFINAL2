@@ -1,0 +1,14 @@
+# Dependencias: se regeneran con npm install
+node_modules/
+
+# Build de producción
+dist/
+
+# Variables de entorno y credenciales (nunca al repositorio)
+.env
+.env.*
+
+# Archivos temporales
+*.log
+.DS_Store
+!.env.example

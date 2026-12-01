@@ -1,0 +1,8 @@
+/* UNIÓN de estilos.
+   HU-1, HU-3 y HU-4 usan Tailwind; HU-2 y los layouts del esqueleto usan global.css.
+   Orden de capas: el CSS del esqueleto queda DESPUÉS de la base de Tailwind (para que sus
+   estilos de HU-2 se vean como se diseñaron) pero ANTES de las utilidades de Tailwind (para que
+   reglas como `button { font: inherit }` no anulen clases como `text-sm font-bold`). */
+@layer theme, base, esqueleto, components, utilities;
+@import "tailwindcss";
+@import "./global.css" layer(esqueleto);
